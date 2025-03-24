@@ -1,7 +1,5 @@
 # BedWars+ Wiki
 
-*Last updated: 2025-03-24 08:52:28 by Krithiv-7*
-
 ## Table of Contents
 
 ### Overview
@@ -16,14 +14,3 @@
 ### Support
 - [FAQ](./FAQ.md)
 - [Troubleshooting](./Troubleshooting.md)
-- [Community & Support](./Community-Support.md)
-
-### Contributing
-- [Contributing](./Contributing.md)
-
-### About
-- [About This Wiki](./About-This-Wiki.md)
-
----
-
-*BedWars+ is not affiliated with Mojang or Hypixel. Minecraft is a registered trademark of Mojang AB.*
