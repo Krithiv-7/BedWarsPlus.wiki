@@ -3,14 +3,14 @@
 ## Table of Contents
 
 ### Overview
-- [Home](./Home.md)
-- [Features Overview](./features.md)
+- [Home](./Home)
+- [Features Overview](./features)
 
 ### Getting Started
-- [Installation Guide](./Installation-Guide.md)
-- [Mods Guide](./mods-guide.md)
-- [Resource Pack Guide](./resource-pack-guide.md)
+- [Installation Guide](./Installation-Guide)
+- [Mods Guide](./mods-guide)
+- [Resource Pack Guide](./resource-pack-guide)
 
 ### Support
-- [FAQ](./FAQ.md)
-- [Troubleshooting](./Troubleshooting.md)
+- [FAQ](./FAQ)
+- [Troubleshooting](./Troubleshooting)
