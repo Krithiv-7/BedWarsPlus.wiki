@@ -1,5 +1,3 @@
-# BedWars+ Wiki
-
 ## Table of Contents
 
 ### Overview
