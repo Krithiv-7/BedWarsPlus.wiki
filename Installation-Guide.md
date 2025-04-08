@@ -17,7 +17,6 @@ Before installing BedWars+, make sure you have:
 
 ### Method 1: Using Modrinth
 
-> **Note:** The BedWars+ modpack is currently under verification on Modrinth. Once verified, it will be available for download. In the meantime, please use the Manual Installation or Third-Party Launcher methods.
 
 1. Visit the BedWars+ Modrinth page at [modrinth.com/modpack/bwp](https://modrinth.com/modpack/bwp)
 2. You can either:
@@ -62,7 +61,7 @@ Before installing BedWars+, make sure you have:
 8. In the launcher, right-click the instance, select "Instance Folder"
 9. Copy the mods and config folders from the extracted BedWars+ files to the instance folder
 
-> **Note:** CurseForge/GDLauncher support is not currently available but will be added soon. In the meantime, you can follow the Third-Party Launcher setup instructions above to install BedWars+ with these launchers manually.
+> **Note:** CurseForge/GDLauncher support is not currently available. In the meantime, you can follow the Third-Party Launcher setup instructions above to install BedWars+ with these launchers manually. (Not Coming anytime soon!)
 
 ## Installing OptiFine
 
