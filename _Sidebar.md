@@ -5,7 +5,7 @@
 - [Features Overview](./features)
 
 ### Getting Started
-- [Installation Guide](./Installation-Guide)
+- [Installation Guide](./Installation)
 - [Mods Guide](./mods-guide)
 - [Resource Pack Guide](./resource-pack-guide)
 
