@@ -1,7 +1,5 @@
 # BedWars+ Wiki
 
-*Last updated: 2025-03-24 08:09:30 by Krithiv-7*
-
 Welcome to the official BedWars+ Wiki! This resource is designed to help you get the most out of your BedWars+ experience.
 
 ## What is BedWars+?
@@ -21,7 +19,7 @@ New to BedWars+? Start with these guides:
 
 Having issues with BedWars+? Join our community for help:
 
-- [Discord Server](https://discord.gg/uuSYkzahBj) - Get real-time support and chat with other users
+- [Discord Server](https://discord.krithiv.dev) - Get real-time support and chat with other users
 - [GitHub Repository](https://github.com/Krithiv-7/BedWarsPlus) - Report bugs or contribute to the project
 
 ## About This Wiki
