@@ -146,7 +146,7 @@ If you encounter issues during installation:
 - **Missing mods**: Verify that all files were extracted correctly
 - **Compatibility issues**: Check if you have other mods that might conflict with BedWars+
 
-For more specific troubleshooting, see our [Troubleshooting](./Troubleshooting) page or join our [Discord](https://discord.gg/uuSYkzahBj) for assistance.
+For more specific troubleshooting, see our [Troubleshooting](./Troubleshooting) page or join our [Discord](https://discord.krithiv.dev) for assistance.
 
 ---
 
